@@ -1,12 +1,13 @@
+
 # 👋 Hi, I'm Gaurav Chavan!
 
 ### 💻 Software Developer | AI/ML Enthusiast | MCA Student
 
 🎓 MCA Student at **Finolex Academy of Management and Technology**
 
-🚀 Passionate about developing scalable applications and intelligent software solutions.
+🚀 Passionate about building scalable software applications and intelligent AI-powered solutions.
 
-🤖 Exploring AI, Machine Learning, NLP, Deep Learning, RAG and Semantic Search.
+🤖 Exploring Artificial Intelligence, Machine Learning, NLP, Deep Learning, RAG and Semantic Search.
 
 💡 Interested in Java Backend Development, Spring Boot, Python and AI Engineering.
 
@@ -18,119 +19,144 @@
 
 ## 🌐 Connect With Me
 
-\<p align="left"> \<a href="[https://www.linkedin.com/in/gaurav-chavan-86a574285/](https://www.linkedin.com/in/gaurav-chavan-86a574285/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a> \<a href="mailto\:gauravchavan101004\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a> \<a href="[https://github.com/GauravChavan2004](https://github.com/GauravChavan2004)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gaurav-chavan-86a574285/)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gauravchavan101004@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GauravChavan2004)
 
 ---
 
-# 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
 ### 💻 Programming Languages
 
-\<p> \<img src="[https://skillicons.dev/icons?i=java,python,javascript,cs&theme=dark](https://skillicons.dev/icons?i=java,python,javascript,cs\&theme=dark)" alt="Programming Languages"/> \</p>
+![Java](https://skillicons.dev/icons?i=java)
+![Python](https://skillicons.dev/icons?i=python)
+![JavaScript](https://skillicons.dev/icons?i=javascript)
+![C#](https://skillicons.dev/icons?i=cs)
 
-`Java` · `Python` · `JavaScript` · `C#`
+**Skills:** Java, Python, JavaScript, C#
 
 ### ⚙️ Frameworks & Backend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=spring,django,fastapi,flask,dotnet,nodejs,express&theme=dark](https://skillicons.dev/icons?i=spring,django,fastapi,flask,dotnet,nodejs,express\&theme=dark)" alt="Backend Frameworks"/>
-\</p>
+![Spring](https://skillicons.dev/icons?i=spring)
+![Django](https://skillicons.dev/icons?i=django)
+![FastAPI](https://skillicons.dev/icons?i=fastapi)
+![Flask](https://skillicons.dev/icons?i=flask)
+![.NET](https://skillicons.dev/icons?i=dotnet)
+![Node.js](https://skillicons.dev/icons?i=nodejs)
+![Express](https://skillicons.dev/icons?i=express)
 
-`Spring Boot` · `Django` · `FastAPI` · `Flask` · `ASP.NET Core` · `Node.js` · `Express.js`
+**Skills:** Spring Boot, Django, FastAPI, Flask, ASP.NET Core, Node.js, Express.js
 
 ### 🌐 Frontend Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,jquery&theme=dark](https://skillicons.dev/icons?i=html,css,bootstrap,jquery\&theme=dark)" alt="Frontend Technologies"/> \</p>
+![HTML5](https://skillicons.dev/icons?i=html)
+![CSS3](https://skillicons.dev/icons?i=css)
+![Bootstrap](https://skillicons.dev/icons?i=bootstrap)
+![jQuery](https://skillicons.dev/icons?i=jquery)
 
-`HTML5` · `CSS3` · `Bootstrap` · `jQuery` · `JavaScript`
+**Skills:** HTML5, CSS3, Bootstrap, JavaScript, jQuery
 
 ### 🗄️ Databases
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,sqlite&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb,sqlite\&theme=dark)" alt="Databases"/>
-\</p>
+![MySQL](https://skillicons.dev/icons?i=mysql)
+![MongoDB](https://skillicons.dev/icons?i=mongodb)
+![SQLite](https://skillicons.dev/icons?i=sqlite)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
-`MySQL` · `MongoDB` · `SQLite` · `SQL Server`
+**Skills:** MySQL, MongoDB, SQLite, SQL Server
 
 ### 🤖 AI / ML / Data Science
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn\&theme=dark)" alt="AI and Machine Learning"/>
-\</p>
+![PyTorch](https://skillicons.dev/icons?i=pytorch)
+![TensorFlow](https://skillicons.dev/icons?i=tensorflow)
+![Scikit-learn](https://skillicons.dev/icons?i=sklearn)
 
-`Artificial Neural Networks (ANN)` · `Multi-Task Deep Neural Networks (MTDNN)` · `Machine Learning` · `Deep Learning` · `NLP` · `Sentence-BERT` · `FAISS` · `RAG` · `BM25` · `TF-IDF` · `Semantic Search` · `Hybrid Retrieval`
+**Skills:**
+- Artificial Neural Networks (ANN)
+- Multi-Task Deep Neural Networks (MTDNN)
+- Machine Learning and Deep Learning
+- Natural Language Processing (NLP)
+- Sentence-BERT and Semantic Search
+- FAISS and Vector Search
+- Retrieval-Augmented Generation (RAG)
+- BM25 and TF-IDF
+- Hybrid Information Retrieval
 
 ### ☁️ Cloud & Development Tools
 
-\<p> \<img src="[https://skillicons.dev/icons?i=aws,git,github,gitlab,vscode,visualstudio,postman&theme=dark](https://skillicons.dev/icons?i=aws,git,github,gitlab,vscode,visualstudio,postman\&theme=dark)" alt="Development Tools"/> \</p>
+![AWS](https://skillicons.dev/icons?i=aws)
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![GitLab](https://skillicons.dev/icons?i=gitlab)
+![VS Code](https://skillicons.dev/icons?i=vscode)
+![Visual Studio](https://skillicons.dev/icons?i=visualstudio)
+![Postman](https://skillicons.dev/icons?i=postman)
 
-`AWS EC2` · `AWS S3` · `Git` · `GitHub` · `GitLab` · `VS Code` · `Visual Studio` · `Postman` · `REST APIs` · `JWT Authentication`
+**Skills:** AWS EC2, AWS S3, Git, GitHub, GitLab, VS Code, Visual Studio, Postman, REST APIs, JWT Authentication
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
 ### 🧠 InnoScope AI – AI-Powered Innovation Recommendation System
 
-An evidence-grounded AI framework for research gap detection and innovation recommendation using research papers and patents.
+An evidence-grounded AI framework for cross-corpus innovation assessment and research gap detection using research papers and patents.
 
 - Custom Multi-Task Deep Neural Network (MTDNN).
-- Cross-corpus research gap detection.
+- Research gap detection and innovation assessment.
 - Sentence-BERT semantic embeddings.
 - FAISS-based similarity search.
 - Hybrid retrieval using BM25 and vector search.
 - Evidence-grounded RAG report generation.
 - FastAPI backend integration.
 
-**Tech Stack:** Python, PyTorch, NLP, Sentence-BERT, FAISS, FastAPI.
+**Technologies:** Python, PyTorch, NLP, Sentence-BERT, FAISS, FastAPI.
 
 ### 📄 AI Resume Analyzer
 
-An AI-powered resume analysis application providing intelligent resume insights.
+An intelligent resume analysis application providing AI-powered resume insights.
 
-**Tech Stack:** Node.js, MongoDB, Google Gemini API, AWS EC2, AWS S3.
+**Technologies:** Node.js, MongoDB, Google Gemini API, AWS EC2, AWS S3.
 
 ### 🎵 MelodyMaven – AI Song Recommendation Chatbot
 
 An emotion-aware chatbot that recommends music based on users' emotions.
 
-**Tech Stack:** Python, Django, jQuery, Text2Emotion, Spotify API.
+**Technologies:** Python, Django, jQuery, Text2Emotion, Spotify API.
 
 ### 🚗 Second-Hand Car Marketplace
 
-A web application for browsing used cars, managing listings and scheduling test drives.
+A web application for browsing used cars, managing listings, filtering vehicles and scheduling test drives.
 
-**Tech Stack:** Python, Django, MySQL, Bootstrap, JavaScript.
-
----
-
-# 📊 GitHub Statistics
-
-\<p align="center"> \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=GauravChavan2004&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=GauravChavan2004\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Stats"/> \<img width="49%" src="[https://streak-stats.demolab.com/?user=GauravChavan2004&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=GauravChavan2004\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/> \</p>
-
-\<p align="center"> \<img width="50%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=GauravChavan2004&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=GauravChavan2004\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/> \</p>
+**Technologies:** Python, Django, MySQL, Bootstrap, JavaScript.
 
 ---
 
-# 🐍 Contribution Activity
+## 📊 GitHub Statistics
 
-\<p align="center">
-\<img src="[https://raw.githubusercontent.com/GauravChavan2004/GauravChavan2004/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/GauravChavan2004/GauravChavan2004/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake"/>
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GauravChavan2004&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
 
----
+![GitHub Streak](https://streak-stats.demolab.com/?user=GauravChavan2004&theme=tokyonight&hide_border=true)
 
-# 💡 Developer Quote
-
-> "Great things are built one line of code at a time."
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GauravChavan2004&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-\<p align="center">
-\<img src="[https://komarev.com/ghpvc/?username=GauravChavan2004&label=Profile%20Views&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=GauravChavan2004\&label=Profile%20Views\&color=blueviolet\&style=for-the-badge)" alt="Profile Views"/>
-\</p>
+## 🐍 Contribution Activity
 
-\<p align="center">
-\<b>⭐ Thanks for visiting my GitHub profile!\</b>\<br/>
+![GitHub Contribution Snake](https://raw.githubusercontent.com/GauravChavan2004/GauravChavan2004/output/github-contribution-grid-snake-dark.svg)
+
+---
+
+## 💡 Developer Quote
+
+> Great things are built one line of code at a time.
+
+---
+
+![Profile Views](https://komarev.com/ghpvc/?username=GauravChavan2004&label=Profile%20Views&color=blueviolet&style=for-the-badge)
+
+### ⭐ Thanks for visiting my GitHub profile!
+
 Let's connect, learn and build something amazing together.
-\</p>
